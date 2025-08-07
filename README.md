@@ -14,7 +14,7 @@ Spring Boot Starter
 ```
 ## Сборка проекта
 ```bash
-git clone 
+git clone https://github.com/justverena/koronatech_test_task.git
 cd koronatech_test_task
 mvn clean package
 java -jar target/util.jar -s -a -p sample- in1.txt in2.txt
