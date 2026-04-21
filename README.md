@@ -1,4 +1,4 @@
-# koronatech_test_task
+# data-segregator
 ## Версии:
 - **Java**: 21
 - **Система сборки**: Maven 3.9.6
@@ -14,8 +14,8 @@ Spring Boot Starter
 ```
 ## Сборка проекта
 ```bash
-git clone https://github.com/justverena/koronatech_test_task.git
-cd koronatech_test_task
+git clone https://github.com/justverena/data-segregator
+cd data-segregator
 mvn clean package
 java -jar target/util.jar -s -a -p sample- in1.txt in2.txt
 java -jar target/util.jar -f -o some/folder -p example2- in3.txt
